@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Phat Nguyen Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo"><i class="fa-solid fa-code"></i> Phat.Dev</a>
+      <div class="nav-controls">
+        <button id="theme-toggle" class="icon-btn" aria-label="Toggle dark mode" title="Toggle Dark Mode">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <button id="menu-toggle" class="icon-btn mobile-only" aria-label="Toggle navigation menu" aria-expanded="false">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+      <nav id="main-nav" class="main-nav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="projects.html" class="active">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="section">
+      <h1>My Web Development Projects</h1>
+      <p class="section-intro">Explore my coursework and personal coding projects. Click any project screenshot to open a full-size Lightbox preview.</p>
+
+      <div class="grid-3">
+        <article class="card project-card">
+          <img src="https://picsum.photos/seed/galleryapp/600/400" alt="Responsive Photo Gallery using CSS Grid" class="lightbox-trigger">
+          <h3>Responsive Photo Gallery</h3>
+          <p>Built with mobile-first CSS Grid, breakpoints at 772px and 992px, plus accessibility queries for reduced motion and dark mode.</p>
+        </article>
+        <article class="card project-card">
+          <img src="https://picsum.photos/seed/tasktracker/600/400" alt="Student Study Planner web application" class="lightbox-trigger">
+          <h3>Student Study Planner</h3>
+          <p>Task management web app allowing students to categorize assignments and save progress automatically in the browser.</p>
+        </article>
+        <article class="card project-card">
+          <img src="https://picsum.photos/seed/weatherui/600/400" alt="Weather Forecast Dashboard interface" class="lightbox-trigger">
+          <h3>Weather Forecast UI</h3>
+          <p>Responsive 5-day forecast layout emphasizing WCAG color contrast, clean typography, and flexible card containers.</p>
+        </article>
+        <article class="card project-card">
+          <img src="https://picsum.photos/seed/storeapp/600/400" alt="Clothing Store Inventory system interface" class="lightbox-trigger">
+          <h3>Store Inventory System</h3>
+          <p>Object-oriented catalog management interface supporting item search, category filtering, and stock status tracking.</p>
+        </article>
+        <article class="card project-card">
+          <img src="https://picsum.photos/seed/quizgame/600/400" alt="Interactive Coding Quiz web page" class="lightbox-trigger">
+          <h3>Interactive Coding Quiz</h3>
+          <p>Timed HTML, CSS, and JavaScript knowledge quiz with instant score calculation and keyboard-accessible controls.</p>
+        </article>
+        <article class="card project-card">
+          <img src="https://picsum.photos/seed/wireframe/600/400" alt="Low-Fidelity Portfolio Wireframe layout" class="lightbox-trigger">
+          <h3>Portfolio Wireframe System</h3>
+          <p>Low-fidelity responsive blueprints designed to plan structural hierarchy across mobile and desktop viewports.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 Phat Nguyen Hoang. Built from scratch for Web Design for Everybody.</p>
+      <div class="social-links">
+        <a href="https://github.com/phat05012007l-sketch" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="contact.html" aria-label="Contact Page"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image Preview">
+    <button id="lightbox-close" class="lightbox-close" aria-label="Close preview">&times;</button>
+    <img id="lightbox-img" src="https://picsum.photos/seed/galleryapp/600/400" alt="Expanded project preview">
+    <p id="lightbox-caption" class="lightbox-caption"></p>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

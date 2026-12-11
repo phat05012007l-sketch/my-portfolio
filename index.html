@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phat Nguyen | Web Developer Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo"><i class="fa-solid fa-code"></i> Phat.Dev</a>
+      <div class="nav-controls">
+        <button id="theme-toggle" class="icon-btn" aria-label="Toggle dark mode" title="Toggle Dark Mode">
+          <i class="fa-solid fa-moon"></i>
+        </button>
+        <button id="menu-toggle" class="icon-btn mobile-only" aria-label="Toggle navigation menu" aria-expanded="false">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+      <nav id="main-nav" class="main-nav" aria-label="Primary Navigation">
+        <ul>
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="projects.html">Projects</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-text">
+        <p class="badge">Software Engineering Student</p>
+        <h1>Hi, I'm Phat Nguyen Hoang</h1>
+        <p>I design and build clean, responsive, and accessible websites from scratch using semantic HTML5, modern CSS Grid, and vanilla JavaScript.</p>
+        <div class="hero-actions">
+          <a href="projects.html" class="btn btn-primary">View My Projects</a>
+          <a href="contact.html" class="btn btn-outline">Get in Touch</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="https://picsum.photos/seed/devprofile/500/400" alt="Developer workspace with laptop and code editor">
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Core Web Skills</h2>
+      <div class="grid-3">
+        <article class="card">
+          <i class="fa-brands fa-html5 card-icon"></i>
+          <h3>Semantic HTML5</h3>
+          <p>Structured, W3C-validated markup built with screen readers, keyboard navigation, and accessibility best practices in mind.</p>
+        </article>
+        <article class="card">
+          <i class="fa-brands fa-css3-alt card-icon"></i>
+          <h3>Responsive CSS3</h3>
+          <p>Mobile-first layouts powered by CSS Grid, Flexbox, custom properties, and adaptive media queries across all screen sizes.</p>
+        </article>
+        <article class="card">
+          <i class="fa-brands fa-js card-icon"></i>
+          <h3>Interactive JavaScript</h3>
+          <p>Dynamic user interfaces featuring theme persistence, interactive image lightboxes, and accessible form validation.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Featured Projects (Click Image to Zoom)</h2>
+      <div class="grid-3">
+        <article class="card project-card">
+          <img src="https://picsum.photos/seed/galleryapp/600/400" alt="Responsive Photo Gallery webpage preview" class="lightbox-trigger">
+          <h3>Responsive Photo Gallery</h3>
+          <p>A mobile-first CSS Grid gallery featuring circular tablet frames, multi-column desktop spans, and dark mode support.</p>
+        </article>
+        <article class="card project-card">
+          <img src="https://picsum.photos/seed/tasktracker/600/400" alt="Student Study Planner interface preview" class="lightbox-trigger">
+          <h3>Student Study Planner</h3>
+          <p>An interactive weekly schedule organizer built with vanilla JavaScript and local storage for tracking coursework deadlines.</p>
+        </article>
+        <article class="card project-card">
+          <img src="https://picsum.photos/seed/weatherui/600/400" alt="Clean Weather Dashboard layout preview" class="lightbox-trigger">
+          <h3>Weather Forecast UI</h3>
+          <p>A high-contrast, accessible weather dashboard designed with semantic landmarks and responsive card grids.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 Phat Nguyen Hoang. Built from scratch for Web Design for Everybody.</p>
+      <div class="social-links">
+        <a href="https://github.com/phat05012007l-sketch" target="_blank" rel="noopener noreferrer" aria-label="GitHub Profile"><i class="fa-brands fa-github"></i></a>
+        <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Profile"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="contact.html" aria-label="Contact Page"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image Preview">
+    <button id="lightbox-close" class="lightbox-close" aria-label="Close preview">&times;</button>
+    <img id="lightbox-img" src="https://picsum.photos/seed/galleryapp/600/400" alt="Expanded project preview">
+    <p id="lightbox-caption" class="lightbox-caption"></p>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
